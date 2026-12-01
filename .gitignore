@@ -1,0 +1,13 @@
+# Secrets: the real key lives in .env; only .env.example is committed.
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Scraped events (the scraper rebuilds this)
+*.db
+
+.DS_Store
